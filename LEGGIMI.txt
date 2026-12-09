@@ -1,0 +1,17 @@
+THE MIND — EDIZIONE OFFLINE 3.0
+Adattamento amatoriale, non ufficiale. Grafica originale ispirata all'atmosfera del gioco.
+
+INSTALLAZIONE GRATUITA
+1. Estrai tutti i file dello ZIP.
+2. Per una prova da PC apri index.html con un browser moderno. Non separare i file.
+3. Crea un repository GitHub pubblico separato da Doodles, ad esempio the-mind. Se lo hai già creato, usa quello.
+4. Carica tutti i file estratti nella root (non lo ZIP). Commit changes.
+5. Settings > Pages > Deploy from a branch > main > / (root) > Save. Apri Visit site.
+6. Invia il link agli altri giocatori. Su iPhone: Safari > Condividi > Aggiungi alla schermata Home. Su Android: Chrome > Installa app/Aggiungi alla schermata Home.
+7. Con internet attivo apri l'app dalla Home, attendi Cache offline pronta. Chiudi, attiva modalità aereo e disattiva Wi-Fi e Bluetooth, poi riapri e verifica. Se hai la vecchia versione, verifica che compaia 3.0 e che la nuova cache sia pronta.
+
+COME GIOCARE
+Il Master crea la partita e comunica il codice livello di 14 cifre a tutti. Ognuno sceglie un posto diverso (Master = 1). Aprite le mani e concentratevi insieme. Nessun timer, nessun suono, nessun turno. Tocca la tua carta più bassa per mostrarla a schermo intero: le altre carte vengono nascoste. Prima di tornare alla mano rivolgi di nuovo il telefono verso di te. In caso di errore, dopo la segnalazione del giocatore che ha una carta inferiore, chi ha giocato troppo presto può premere Errore confermato nella schermata della carta: diventa rossa. Il Master inserisce il numero giocato e conferma l’errore; se è stato il Master a giocare la carta, il pulsante sulla carta ha già registrato la vita persa. Gli altri giocatori usano lo stesso numero per scartare tutte le carte inferiori e mostrano gli scarti. Ogni numero è conteggiato una sola volta per livello sul Master. Nessun errore viene rilevato automaticamente fra telefoni; non premete il pulsante se non c’è un errore effettivo. Stella ninja: consenso di tutti, ognuno preme il proprio pulsante una volta. Quando tutte le mani sono vuote il Master completa il livello e genera il nuovo codice. Le risorse comuni aggiornate sono visibili sul Master, non sincronizzate. Modalità cieca: il Master registra ogni posa degli altri con il numero del posto, in ordine, mentre le proprie sono automatiche; le stelle sono registrate dal Master. A fine livello viene mostrato l'ordine e verificato.
+
+LIMITI DELLA MODALITÀ OFFLINE
+Non occorre alcuna rete durante il gioco dopo l'installazione. Non ci sono QR in questa versione: il codice condiviso usa un seme comune, non una cifratura; non cercate di decodificarlo. Il Master non vede le altre mani nell'interfaccia. Non è possibile verificare le azioni locali degli altri in modalità normale. Regolamento: https://www.nsv.de/wp-content/uploads/2024/04/TheMind_I.pdf
